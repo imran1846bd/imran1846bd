@@ -4,14 +4,14 @@ Welcome! I build AI applications and explore how software behaves in simulated e
 
 ## Research projects
 
-### 🛡️ [HoneyPrint](https://github.com/imran1846bd/honeyprint-general-honeypot) · Additive manufacturing security
+[![HoneyPrint · Additive manufacturing security. How does a printer respond to a command?](assets/honeyprint.svg)](https://github.com/imran1846bd/honeyprint-general-honeypot)
 
-**Follow a command through a simulated 3D printer.** HoneyPrint captures interactions with OctoPrint, Klipper and custom printer interfaces. Its dashboard puts commands and responses in sequence so researchers can reconstruct a session.
+HoneyPrint captures interactions with OctoPrint, Klipper and custom printer interfaces. Its dashboard puts commands and responses in sequence so researchers can reconstruct a session.
 
-### 🎓 [UniRegAI](https://github.com/imran1846bd/AI-powered-registrar-s-office-main) · Multi-agent AI
+[![UniRegAI · Multi-agent AI. Can I take this course next term?](assets/uniregai.svg)](https://github.com/imran1846bd/AI-powered-registrar-s-office-main)
 
-**“Can I take this course next term?”** UniRegAI routes that question to specialist agents that consult academic policies and student records. The agents share findings within the request, while Python tools check permissions. A trace shows how they reached the answer.
+UniRegAI routes that question to specialist agents that consult academic policies and student records. The agents share findings within the request, while Python tools check permissions. A trace shows how they reached the answer.
 
-### 🌳 [SolToAstToSbt](https://github.com/imran1846bd/SolToAstToSbt) · Smart contract analysis
+[![SolToAstToSbt · Smart contract analysis. Where does each syntax node appear in the code?](assets/solidity.svg)](https://github.com/imran1846bd/SolToAstToSbt)
 
-**Look inside a Solidity wallet’s syntax tree.** This prototype uses Python to pair each extracted node type with its source text. The resulting JSON makes it easy to inspect which pieces of the contract correspond to which nodes.
+This prototype uses Python to pair each extracted node type with its source text. The resulting JSON makes it easy to inspect which pieces of the contract correspond to which nodes.

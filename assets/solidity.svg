@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="206" viewBox="0 0 960 206" role="img" aria-labelledby="title desc">
+<title id="title">SolToAstToSbt · Smart contract analysis</title><desc id="desc">Where does each syntax node appear in the code?</desc>
+<defs><linearGradient id="bg" x2="1" y2=".2"><stop stop-color="#101923"/><stop offset=".59" stop-color="#16212c"/><stop offset="1" stop-color="#443458"/></linearGradient>
+<pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#d0b9ff" opacity=".26"/></pattern></defs>
+<rect width="960" height="206" rx="18" fill="url(#bg)"/>
+<path d="M0 57h5v92H0z" fill="#d0b9ff"/>
+<rect x="656" y="1" width="303" height="204" rx="18" fill="url(#grid)"/>
+<g transform="translate(681 15)" color="#d0b9ff" stroke="#d0b9ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="#443458"><path d="M119 40v22H68v22m51-22h51v22M68 101v17H40v21m28-21h28v21m74-38v38"/><rect x="103" y="22" width="32" height="18" rx="4"/><path d="M112 31h14"/><rect x="52" y="83" width="32" height="18" rx="4"/><path d="M61 92h14"/><rect x="154" y="83" width="32" height="18" rx="4"/><path d="M163 92h14"/><rect x="24" y="139" width="32" height="18" rx="4"/><path d="M33 148h14"/><rect x="80" y="139" width="32" height="18" rx="4"/><path d="M89 148h14"/><rect x="154" y="139" width="32" height="18" rx="4"/><path d="M163 148h14"/></g>
+<g font-family="Arial, Helvetica, sans-serif"><text x="35" y="45" fill="#d0b9ff" font-size="17" letter-spacing="2.2">SMART CONTRACT ANALYSIS</text>
+<text x="32" y="112" fill="#f7f5f0" font-size="60" font-weight="700">SolToAstToSbt</text><text x="36" y="164" fill="#e1e7e9" font-size="23">Where does each syntax node appear in the code?</text></g>
+</svg>

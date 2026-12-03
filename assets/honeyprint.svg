@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="206" viewBox="0 0 960 206" role="img" aria-labelledby="title desc">
+<title id="title">HoneyPrint · Additive manufacturing security</title><desc id="desc">How does a printer respond to a command?</desc>
+<defs><linearGradient id="bg" x2="1" y2=".2"><stop stop-color="#101923"/><stop offset=".59" stop-color="#16212c"/><stop offset="1" stop-color="#583529"/></linearGradient>
+<pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#ffbc79" opacity=".26"/></pattern></defs>
+<rect width="960" height="206" rx="18" fill="url(#bg)"/>
+<path d="M0 57h5v92H0z" fill="#ffbc79"/>
+<rect x="656" y="1" width="303" height="204" rx="18" fill="url(#grid)"/>
+<g transform="translate(681 15)" color="#ffbc79" stroke="#ffbc79" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="#583529"><path d="M60 145V32l68-18 56 25v109M60 32l56 26 68-19M116 58v106M58 145l58 26 70-22-57-25zM75 65l85-24M111 55v18l9 6 9-10v-19"/><path d="m91 125 28 12 30-10-29-12z"/><path d="m91 121 28 12 30-10-29-12z"/><path d="m91 117 28 12 30-10-29-12z"/><path d="m91 113 28 12 30-10-29-12z"/><path d="m91 109 28 12 30-10-29-12z"/><path d="m91 105 28 12 30-10-29-12z"/><path d="m91 101 28 12 30-10-29-12z"/></g>
+<g font-family="Arial, Helvetica, sans-serif"><text x="35" y="45" fill="#ffbc79" font-size="17" letter-spacing="2.2">ADDITIVE MANUFACTURING SECURITY</text>
+<text x="32" y="112" fill="#f7f5f0" font-size="60" font-weight="700">HoneyPrint</text><text x="36" y="164" fill="#e1e7e9" font-size="23">How does a printer respond to a command?</text></g>
+</svg>
