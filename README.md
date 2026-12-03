@@ -4,14 +4,14 @@ Welcome! I build AI applications and explore how software behaves in simulated e
 
 ## Research projects
 
-### Additive manufacturing security · [HoneyPrint](https://github.com/imran1846bd/honeyprint-general-honeypot)
+### 🛡️ [HoneyPrint](https://github.com/imran1846bd/honeyprint-general-honeypot) · Additive manufacturing security
 
-What can a simulated 3D printer reveal about the commands it receives? HoneyPrint records interactions with OctoPrint, Klipper and custom printer interfaces. Its event dashboard lets a researcher trace a session and examine how the simulated printer responded.
+**Follow a command through a simulated 3D printer.** HoneyPrint captures interactions with OctoPrint, Klipper and custom printer interfaces. Its dashboard puts commands and responses in sequence so researchers can reconstruct a session.
 
-### Multi-agent AI · [UniRegAI](https://github.com/imran1846bd/AI-powered-registrar-s-office-main)
+### 🎓 [UniRegAI](https://github.com/imran1846bd/AI-powered-registrar-s-office-main) · Multi-agent AI
 
-Answering “Can I take this course next term?” requires both academic policy and a student's record. UniRegAI explores how specialist agents can share findings within one request while Python tools enforce access rules. A workflow trace shows which agents and tools contributed to an answer.
+**“Can I take this course next term?”** UniRegAI routes that question to specialist agents that consult academic policies and student records. The agents share findings within the request, while Python tools check permissions. A trace shows how they reached the answer.
 
-### Smart contract analysis · [SolToAstToSbt](https://github.com/imran1846bd/SolToAstToSbt)
+### 🌳 [SolToAstToSbt](https://github.com/imran1846bd/SolToAstToSbt) · Smart contract analysis
 
-This exploratory project uses a Solidity wallet contract to study how source code is represented in an abstract syntax tree. A Python script extracts node types and source text from a tree dump and writes the pairs to JSON for inspection.
+**Look inside a Solidity wallet’s syntax tree.** This prototype uses Python to pair each extracted node type with its source text. The resulting JSON makes it easy to inspect which pieces of the contract correspond to which nodes.
